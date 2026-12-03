@@ -6,8 +6,6 @@
 
 `route` is an OpenResty-based HTTP reverse proxy designed for the abcdesktop platform. It provides secure, JWT-authenticated routing to user desktop containers running in Kubernetes.
 
----
-
 ## Architecture Overview
 
 ```
